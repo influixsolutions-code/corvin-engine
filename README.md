@@ -8,7 +8,7 @@ and wrote the code together with AI coding agents (Claude Code).
 
 > The code is private because the system is still in use. This page shows what it does and what it achieved.
 
-<!-- PRESENTATION VIDEO -->
+https://github.com/user-attachments/assets/dbd6c7ab-ebe0-4e91-ad0a-baebefdcf47a
 
 ## Results
 
